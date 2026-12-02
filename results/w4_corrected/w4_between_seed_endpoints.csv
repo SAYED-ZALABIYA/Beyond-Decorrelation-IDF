@@ -1,0 +1,13 @@
+dataset,architecture,tc_measure,n_seeds,spearman_delta_tc_vs_accuracy_gain,spearman_delta_tc_vs_final_accuracy
+moons,mlp,tc_final,5,-0.3,0.7071067811865475
+moons,mlp,tc_sum,5,-0.3,0.7071067811865475
+moons,rnn,tc_final,5,0.0,0.28867513459481287
+moons,rnn,tc_sum,5,0.0,0.28867513459481287
+spiral,mlp,tc_final,5,-0.7,-0.7999999999999999
+spiral,mlp,tc_sum,5,-0.6,-0.6
+spiral,rnn,tc_final,5,-0.09999999999999999,0.8660254037844386
+spiral,rnn,tc_sum,5,-0.09999999999999999,0.8660254037844386
+xor,mlp,tc_final,5,-0.9746794344808964,-0.39999999999999997
+xor,mlp,tc_sum,5,-0.8207826816681233,-0.3
+xor,rnn,tc_final,5,0.0,0.20519567041703082
+xor,rnn,tc_sum,5,-0.09999999999999999,0.051298917604257706
