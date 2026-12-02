@@ -1,0 +1,1 @@
+29 Python files passed AST parsing. The bundled figure-generation script successfully produced four PDFs and four PNGs from archived CSV inputs in the current Linux environment. No training or clean installation was performed. Archived figures have not been verified byte-for-byte against the camera-ready manuscript. Review rights and all scripts before public release.
