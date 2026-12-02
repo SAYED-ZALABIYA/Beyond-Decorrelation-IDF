@@ -1,0 +1,28 @@
+
+cff-version: 1.2.0
+message: "If you use this software or its experimental artifacts, please cite the associated research paper."
+title: "Beyond Decorrelation: An Integration Dynamics Framework (IDF) for Neural Network Learning"
+type: software
+authors:
+  - family-names: "Hussein"
+    given-names: "Mohamed Ahmed"
+    affiliation: "El Shorouk Academy, Cairo, Egypt"
+  - family-names: "Mohammed"
+    given-names: "ElSayed A."
+    affiliation: "El Shorouk Academy, Cairo, Egypt"
+abstract: >-
+  Research software and experimental artifacts for
+  investigating Gaussian total correlation dynamics
+  during neural network training across synthetic
+  classification tasks, architectural controls,
+  measurement diagnostics, and preprocessing
+  validation.
+keywords:
+  - neural networks
+  - total correlation
+  - information theory
+  - representation learning
+  - representation dynamics
+  - reproducibility
+  - effective rank
+  - covariance regularization
