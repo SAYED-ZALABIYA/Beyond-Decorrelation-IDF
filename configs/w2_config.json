@@ -1,0 +1,33 @@
+{
+  "datasets": [
+    "xor",
+    "moons",
+    "spiral"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "variants": [
+    "original_mlp2",
+    "original_rnn_double3",
+    "standard_rnn3",
+    "depth_mlp3",
+    "untied_rnn3"
+  ],
+  "epochs": 40,
+  "n_samples": 1024,
+  "data_noise": 0.1,
+  "batch_size": 128,
+  "lr": 0.01,
+  "width": 8,
+  "ridge": 1e-06,
+  "device": "auto",
+  "every_epoch": false,
+  "output": "results/w2_matched",
+  "device_used": "cpu",
+  "torch_version": "2.12.1+cpu"
+}
